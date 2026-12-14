@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Data and experiment artifacts
+datasets/
+results/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.log
+
+# Old draft
+mvtec_ad_patchcore_padim_draem_portfolio.ipynb
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
